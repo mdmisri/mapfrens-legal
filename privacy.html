@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Mapfrens</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        
+        nav {
+            background-color: white;
+            padding: 15px 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+            margin-right: 30px;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #764ba2;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .container h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        
+        .updated {
+            color: #999;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+        
+        h2 {
+            color: #667eea;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        h2:first-of-type {
+            margin-top: 0;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+        
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Privacy Policy</h1>
+        <p>Mapfrens - Location-Based Social App</p>
+    </header>
+    
+    <nav>
+        <a href="index.html">← Back to Home</a>
+        <a href="terms.html">Read Terms & Conditions →</a>
+    </nav>
+    
+    <div class="container">
+        <h1>Mapfrens Privacy Policy</h1>
+        <div class="updated">Last updated: 8 December 2025</div>
+        
+        <h2>Overview</h2>
+        <p>Mapfrens is a location-based social and chat app. This policy explains what we collect, how we use it, and your rights. It is intended to comply with Google Play and Apple App Store requirements.</p>
+        
+        <h2>Data We Collect</h2>
+        <ul>
+            <li><strong>Account & Profile:</strong> Google account ID, email, display name, avatar/photo, optional bio/interests.</li>
+            <li><strong>Location (user-controlled):</strong> Current and background location when enabled for map/nearby features.</li>
+            <li><strong>Social Graph:</strong> Friends, friend requests, blocks, waves, hide-from-strangers/ghost mode settings.</li>
+            <li><strong>Chats & Activity:</strong> Direct messages, typing indicators, unread status, message status (sent/delivered/seen), timestamps; chat partner lists.</li>
+            <li><strong>Device & App Info:</strong> Device identifiers used for push tokens, app version, basic diagnostics/logging for security and service quality.</li>
+            <li><strong>Usage Events:</strong> Presence/online state (connected/background), proximity calculations for nearby users.</li>
+            <li><strong>Local Storage:</strong> Session tokens and user data cached in AsyncStorage for sign-in persistence.</li>
+            <li><strong>Deletion State:</strong> Soft-delete flags (deleted, deletedAt) and restoration state.</li>
+        </ul>
+        
+        <h2>How We Use Data</h2>
+        <ul>
+            <li>Provide and improve location-based discovery (friends/nearby), chats, notifications, waves, and blocking features.</li>
+            <li>Show presence/nearby info according to your settings (ghost mode/hide-from-strangers).</li>
+            <li>Maintain security, prevent abuse, and enforce policies (e.g., block lists, hide-from-strangers).</li>
+            <li>Deliver push notifications for messages, friend requests, proximity alerts, and important account updates.</li>
+            <li>Perform soft delete/restoration workflows and lifecycle management.</li>
+        </ul>
+        
+        <h2>Data Storage & Services</h2>
+        <ul>
+            <li><strong>Firebase/Firestore:</strong> Primary storage for users, friendships, requests, chats, push tokens, presence/location states.</li>
+            <li><strong>Server (Node/Express + Socket.IO):</strong> Real-time updates, proximity calculations.</li>
+            <li><strong>Device storage (AsyncStorage):</strong> Session persistence.</li>
+            <li><strong>Google Maps:</strong> Map tiles and geocoding; their terms apply to map usage.</li>
+        </ul>
+        
+        <h2>Location Permissions & Disclaimers</h2>
+        <ul>
+            <li>Location sharing is optional and controlled via OS permissions and in-app settings.</li>
+            <li>Background location may be requested to keep live location active when enabled.</li>
+            <li>Accuracy may vary; do not rely on Mapfrens for navigation, emergency, or safety-critical purposes.</li>
+        </ul>
+        
+        <h2>Third-Party Services</h2>
+        <ul>
+            <li><strong>Firebase/Firestore/Firebase Admin:</strong> Authentication support, data storage.</li>
+            <li><strong>Socket.IO:</strong> Real-time messaging/location updates.</li>
+            <li><strong>Expo/Push Notifications:</strong> Delivering notifications.</li>
+            <li><strong>Google Sign-In:</strong> Account authentication.</li>
+            <li><strong>Google Maps:</strong> Map tiles and geocoding. Their terms apply.</li>
+        </ul>
+        
+        <h2>Data Sharing</h2>
+        <ul>
+            <li>Shared with other users according to your settings: name/avatar, presence, location (when enabled), and chat content within conversations.</li>
+            <li>Service providers listed above receive data needed to operate the app.</li>
+            <li>We do not sell personal data.</li>
+        </ul>
+        
+        <h2>Data Retention</h2>
+        <ul>
+            <li>Chat messages and related metadata are retained to provide history until you delete your account or we decide otherwise in accordance with this policy.</li>
+            <li>Soft-deleted accounts: deleted + deletedAt stored; accounts can be restored within the published window.</li>
+            <li>After 30 days, we may permanently delete soft-deleted accounts; chat history may persist with the sender shown as "Mapfrens User."</li>
+            <li>Logs and technical data are retained as needed for security and operations.</li>
+        </ul>
+        
+        <h2>User Controls & Rights</h2>
+        <ul>
+            <li><strong>Location Controls:</strong> Enable/disable in device settings and in-app controls (ghost mode, hide-from-strangers).</li>
+            <li><strong>Access/Correction:</strong> Request a copy or correction of your data.</li>
+            <li><strong>Deletion:</strong> Use the in-app delete account flow (soft delete). You may request permanent deletion; message history may be retained with generic attribution.</li>
+            <li><strong>Push Notifications:</strong> Manage permissions in device settings.</li>
+        </ul>
+        
+        <h2>Children's Data</h2>
+        <p>Not directed to children under 13. Users 13–17 should only use the app with guardian permission. If we learn we collected data from a child under 13 without proper consent, we will delete it.</p>
+        
+        <h2>Security Measures</h2>
+        <p>Uses HTTPS, token-based access, Firebase/Firestore security rules, and server-side checks. No system is 100% secure; protect your device and credentials.</p>
+        
+        <h2>International Transfers</h2>
+        <p>Data is primarily processed on servers in India and may be processed in other regions where our service providers operate.</p>
+        
+        <h2>Changes to this Policy</h2>
+        <p>We may update this policy. Material changes will be communicated where practical; continued use constitutes acceptance.</p>
+        
+        <h2>Contact</h2>
+        <p>If you have questions about this Privacy Policy, please contact us at: <a href="mailto:mapfrens@gmail.com.com">mapfrens@gmail.com.com</a></p>
+    </div>
+    
+    <footer>
+        <p><strong>Mapfrens</strong> - Connect with friends near you</p>
+        <p>&copy; 2025 Mapfrens. All rights reserved.</p>
+        <p><a href="index.html">Home</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms & Conditions</a></p>
+    </footer>
+</body>
+</html>
